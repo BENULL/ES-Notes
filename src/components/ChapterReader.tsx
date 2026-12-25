@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import strategyCoverImg from '../assets/images/ebook_strategy_cover_1797431086448.jpg';
 import {
   AlertCircle,
   ArrowLeft,
@@ -155,7 +156,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             <div className="md:col-span-5 bg-[#F4EFE6] dark:bg-stone-900 relative min-h-[200px]">
               {!imgFailed ? (
                 <img
-                  src="/src/assets/images/ebook_strategy_cover_1797431086448.jpg"
+                  src={strategyCoverImg}
                   alt="几何天平与供需平衡曲线插画，象征电商策略算法中的权衡与优化"
                   referrerPolicy="no-referrer"
                   onError={() => setImgFailed(true)}
