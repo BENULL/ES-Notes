@@ -1,0 +1,6 @@
+{
+  "name": "电商策略算法通关指南",
+  "description": "从原理直觉到业界实战的电商策略算法交互式学习手册，涵盖因果推断、运筹优化、智能定价、搜广推混排、生成式推荐与大厂高频面试实战。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
